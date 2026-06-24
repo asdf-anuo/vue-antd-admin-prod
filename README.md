@@ -77,5 +77,5 @@ vue-antd-project/
 
 ---
 
-**作者**: Manus AI
+**作者**: ANUOVISION
 **日期**: 2026年3月31日
